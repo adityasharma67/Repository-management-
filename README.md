@@ -36,14 +36,16 @@ Defines the campus food-ordering workflow, including selecting available food it
 
 ```text
 .
-├── README.md
-└── modules/
-    ├── attendance.py       # Attendance recording and calculations
-    ├── library.py          # Book issue and return operations
-    └── food_ordering.py    # Online campus food-order workflow
+|-- README.md
+|-- modules/
+|   |-- attendance.py       # Attendance recording and calculations
+|   |-- library.py          # Book issue and return operations
+|   `-- food_ordering.py    # Online campus food-order workflow
+`-- tests/
+    `-- test_attendance.py  # Attendance calculation regression tests
 ```
 
-The `modules/` directory is created as each module is implemented. No application entry point, dependency manifest, or automated test suite is currently included.
+The `modules/` directory is created as each module is implemented. No application entry point or dependency manifest is currently included.
 
 ## Setup
 
@@ -69,6 +71,12 @@ The `modules/` directory is created as each module is implemented. No applicatio
    ```
 
 No package installation step is needed for the standard-library modules.
+
+Run the automated tests with:
+
+```bash
+python3 -m unittest discover -s tests -v
+```
 
 ## Development
 

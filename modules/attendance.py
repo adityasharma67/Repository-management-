@@ -12,4 +12,6 @@ def mark_student_attendance(
 
 def calculate_attendance_percentage(attended: int, total: int) -> float:
     """Calculate the percentage of classes attended."""
-    return attended / total * 100
+    if total == 0:
+        return 0.0
+    return round(attended / total * 100, 2)
